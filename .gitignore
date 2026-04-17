@@ -1,0 +1,5 @@
+.vsconfig
+.vs/*
+Library/*
+obj/*
+UserSettings/*
